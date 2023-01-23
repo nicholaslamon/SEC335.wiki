@@ -4,6 +4,12 @@ Okay this was hard because I'm not used to scripting, as I took that class sopho
 
 Here are the two scripts I wrote for this assignment:
 
-ipsweep.bash
+[ipsweep.bash](https://github.com/nicholaslamon/SEC335/blob/main/ipsweep.bash)
+![image](https://user-images.githubusercontent.com/70776282/214175862-e8f4c9de-0096-42a8-8966-efcb6ccdab57.png)
 
-nmapsweep.bash
+This script pings a list of hosts as designated in the script and then outputs the results to a target file.
+
+[nmapsweep.bash](https://github.com/nicholaslamon/SEC335/blob/main/nmapsweep.bash)
+![image](https://user-images.githubusercontent.com/70776282/214175908-e4b49255-835b-445e-b7ec-4e64ee336c64.png)
+
+This script runs a nmap scan on a range of IP addresses and outputs the results to a target file.
