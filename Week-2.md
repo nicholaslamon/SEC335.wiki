@@ -22,4 +22,4 @@ This lab focused on using nmap for some basic port scanning. Just recognizing ho
 
 ![image](https://user-images.githubusercontent.com/70776282/214180306-7e1843b4-ecf9-4f58-8f2b-aa43fc567a95.png)
 
-Copied a quick script that does some basic port scanning, which is here.
+Copied a quick script that does some basic port scanning, which is [here](https://github.com/nicholaslamon/SEC335/blob/main/portscanner.bash).
