@@ -23,3 +23,16 @@ This lab focused on using nmap for some basic port scanning. Just recognizing ho
 ![image](https://user-images.githubusercontent.com/70776282/214180306-7e1843b4-ecf9-4f58-8f2b-aa43fc567a95.png)
 
 Copied a quick script that does some basic port scanning, which is [here](https://github.com/nicholaslamon/SEC335/blob/main/portscanner.bash).
+
+## Lab 2.2
+
+This lab is a continuation of lab 2.1, where we are working with port scanning of a Windows 10 machine from our Kali box.
+
+Useful things to know:
+
+Windows uses port 3389/tcp for RDP connections.
+
+![image](https://user-images.githubusercontent.com/70776282/214441452-9d13f015-62bb-45be-bfae-603971bf3365.png)
+
+
+
