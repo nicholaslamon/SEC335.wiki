@@ -15,3 +15,11 @@ This script pings a list of hosts as designated in the script and then outputs t
 This script runs a nmap scan on a range of IP addresses and outputs the results to a target file.
 
 ![image](https://user-images.githubusercontent.com/70776282/214175908-e4b49255-835b-445e-b7ec-4e64ee336c64.png)
+
+## Lab 2.1
+
+This lab focused on using nmap for some basic port scanning. Just recognizing how nmap works, what order it scans ports in, and how to understand the output.
+
+![image](https://user-images.githubusercontent.com/70776282/214180306-7e1843b4-ecf9-4f58-8f2b-aa43fc567a95.png)
+
+Copied a quick script that does some basic port scanning, which is here.
