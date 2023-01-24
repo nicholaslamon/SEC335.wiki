@@ -36,8 +36,8 @@ Windows uses port 3389/tcp for RDP connections.
 
 ### Useful NMAP args
 
-* -p -- designate port/port range(-pX-Y).
-* -sV -- shows the OS version of the box you are scanning.
-* -sC -- shows the script scanning information
-* -A -- shows way too much information about everything.
-* --traceroute -- traces the route to the machine and displays it.
+* `-p` -- designate port/port range(-pX-Y).
+* `-sV` -- shows the OS version of the box you are scanning.
+* `-sC` -- shows the script scanning information
+* `-A` -- shows way too much information about everything.
+* `--traceroute` -- traces the route to the machine and displays it.
